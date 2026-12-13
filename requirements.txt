@@ -1,7 +1,4 @@
 streamlit
 numpy
-scikit-learn==1.10.0
-pandas==3.1.2
-matplotlib
-seaborn
-plotly
+scikit-learn
+pandas
